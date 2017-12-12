@@ -1,1 +1,2 @@
-### Universidad de Occidente @bidkarAragon
+### Universidad de Occidente
+`@bidkarAragon`
