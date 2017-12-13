@@ -7,6 +7,8 @@
 
 ***
 
-> Se recomienda instalar [XAMPP](https://www.apachefriends.org/es/index.html) ya que cuenta con una forma sencilla y rápida de instalar los distintos servidores mencionados anteriormente, Apache, MySQL y PHP.
+- Se recomienda instalar [XAMPP](https://www.apachefriends.org/es/index.html) ya que cuenta con una forma sencilla y rápida de instalar los distintos servidores mencionados anteriormente, Apache, MySQL y PHP.
+- Para el caso del editor de texto Visual Studio Code se recomiendan las siguientes extensiones
+
 
 
