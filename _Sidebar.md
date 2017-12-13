@@ -1,5 +1,5 @@
 # Menu
-* [Home][home]
+* [Inicio][home]
 * [Software recomendado][required-software]
 
 

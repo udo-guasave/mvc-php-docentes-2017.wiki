@@ -7,6 +7,6 @@
 **La Vista:** Presenta el 'modelo' en un formato adecuado para interactuar, por tanto requiere de dicho 'modelo' la información que debe representar como salida.
 
 ## Diagrama MVC
-![MVC](images/mvc-diagram-es.svg)
+![MVC](images/mvc-diagram-es.png)
 
 > [Bibliografía: Wikipedia](https://es.wikipedia.org/wiki/Modelo-vista-controlador)

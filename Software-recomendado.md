@@ -1,5 +1,3 @@
-# Software recomendado
-
 ### Requerimientos de software
 - Servidor web (Apache httpd web server)
 - Servidor de aplicaciones (PHP ~5.6)
