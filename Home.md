@@ -3,6 +3,10 @@
 1. Servidor web (Apache httpd web server)
 1. Servidor de aplicaciones (PHP ~5.6)
 1. Servidor de base de datos (MySQL ~5.6)
-1. Paquete instalable [XAMPP](https://www.apachefriends.org/es/index.html)
 1. Editor de código [Visual Studio Code](https://code.visualstudio.com/)
+
+***
+
+> Se recomienda instalar [XAMPP](https://www.apachefriends.org/es/index.html) ya que cuenta con una forma sencilla y rápida de instalar los distintos servidores mencionados anteriormente, Apache, MySQL y PHP.
+
 
