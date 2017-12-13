@@ -2,11 +2,15 @@
 1. Puertos
     - Abrir archivo `c:\xampp\apache\conf\httpd.conf`
     - Ubicar la línea con la instrucción `Listen 80` y cambiar por el puerto requerido en caso de estar ocupado el 80
-2. Inclusión de Virtual Hosts
+2. Probar en el navegador que apache este funcionando [`http://localhost`](http://localhost)
+
+![localhost](images/localhost.png)
+
+3. Inclusión de Virtual Hosts
     - Abrir archivo `c:\xampp\apache\conf\httpd.conf`
     - Ubicar la línea con el contenido `Include c:\xampp\apache\conf\extra\httpd-vhosts.conf`
     - Verificar que este descomentada la línea (que no inicie con #) y descomentar en caso de ser necesario
-3. Virtual Host
+4. Virtual Host
     - Abrir archivo `c:\xampp\apache\conf\extra\httpd-vhosts.conf`
     - Agregar al final la siguiente configuración:
 ```
