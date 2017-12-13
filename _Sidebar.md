@@ -3,8 +3,10 @@
 * [Software recomendado][required-software]
 * Configuración
     - [DNS local][dns-local]
+    - [Apache][apache]
 
 
 [home]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/Home
 [required-software]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/Software-recomendado
 [dns-local]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/DNS-local
+[apache]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/Apache
