@@ -7,6 +7,7 @@
     - [Apache][apache]
     - [PHP][php]
     - [Visual Studio Code][vscode]
+    - [Depuración][depuracion]
 
 
 [home]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/Home
@@ -16,3 +17,4 @@
 [apache]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/Apache
 [php]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/PHP
 [vscode]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/VSCode
+[depuracion]: https://github.com/udo-guasave/mvc-php-docentes-2017/wiki/Depuracion
