@@ -1,2 +1,2 @@
 ### Universidad de Occidente
-`@bidkarAragon`
+[@bidkar](https://github.com/bidkar)
