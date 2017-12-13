@@ -32,3 +32,7 @@
 > Después de cada cambio en la configuración de apache es necesario reiniciar el servicio para que tome en cuenta los cambios. Se recomienda utilizar el XAMPP Panel Control para iniciar, detener y/o reiniciar servicios de XAMPP.
 
 ![XAMPP Panel Control](images/xampp-control-panel-running.jpg)
+
+5. Probar en el navegador que el sitio virtual funcione [`http://phpmvc.dev`](http://phpmvc.dev) ó [`http://www.phpmvc.dev`](http://www.phpmvc.dev)
+
+![localhost](images/phpmvc.png)

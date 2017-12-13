@@ -8,4 +8,4 @@
 ```
 4. Probar en el navegador que el sitio este funcionando [`http://localhost/phpmvc`](http://localhost/phpmvc)
 
-![localhost](images/phpmvc.png)
+![localhost](images/localhost-phpmvc.png)
