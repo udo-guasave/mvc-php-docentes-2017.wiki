@@ -1,2 +1,1 @@
-### Universidad de Occidente
-[@bidkar](https://github.com/bidkar)
+[![UDO Guasave](images/udo_footer.png)](http://udo.mx/Sitio/index.php/en/unds/guasave)
