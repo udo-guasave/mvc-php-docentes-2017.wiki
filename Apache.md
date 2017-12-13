@@ -24,3 +24,7 @@
         </Directory>
     </VirtualHost>
 ```
+
+> Después de cada cambio en la configuración de apache es necesario reiniciar el servicio para que tome en cuenta los cambios. Se recomienda utilizar el XAMPP Panel Control para iniciar, detener y/o reiniciar servicios de XAMPP.
+
+![XAMPP Panel Control](images/xampp-control-panel-running.jpg)
