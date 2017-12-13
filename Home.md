@@ -1,16 +1,12 @@
-# Curso de PHP - MVC _Modelo Vista Controlador_
-**Requerimientos de software (Recomendado)**
-1. Servidor web (Apache httpd web server)
-1. Servidor de aplicaciones (PHP ~5.6)
-1. Servidor de base de datos (MySQL ~5.6)
-1. Editor de código [Visual Studio Code](https://code.visualstudio.com/)
+# Curso de PHP - Patrón MVC _Modelo Vista Controlador_
 
-***
+**El Modelo:** Es la representación de la información con la cual el sistema opera, por lo tanto gestiona todos los accesos a dicha información, tanto consultas como actualizaciones, implementando también los privilegios de acceso que se hayan descrito en las especificaciones de la aplicación. Envía a la 'vista' aquella parte de la información que en cada momento se le solicita para que sea mostrada. Las peticiones de acceso o manipulación de información llegan al 'modelo' a través del 'controlador'.
 
-- Se recomienda instalar [XAMPP](https://www.apachefriends.org/es/index.html) ya que cuenta con una forma sencilla y rápida de instalar los distintos servidores mencionados anteriormente, Apache, MySQL y PHP.
-- Para el caso del editor de texto Visual Studio Code se recomiendan las siguientes extensiones
-    - [Path Autocomplete](https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete)
-    - [PHP Debug](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)
-    - [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
-    - [vscode-icons](https://marketplace.visualstudio.com/items?itemName=robertohuertasm.vscode-icons)
+**El Controlador:** Responde a eventos e invoca peticiones al 'modelo' cuando se hace alguna solicitud sobre la información. También puede enviar comandos a su 'vista' asociada si se solicita un cambio en la forma en que se presenta el 'modelo', por tanto se podría decir que el 'controlador' hace de intermediario entre la 'vista' y el 'modelo'.
 
+**La Vista:** Presenta el 'modelo' en un formato adecuado para interactuar, por tanto requiere de dicho 'modelo' la información que debe representar como salida.
+
+## Diagrama MVC
+![MVC](images/mvc-diagram-es.svg)
+
+> [Bibliografía: Wikipedia](https://es.wikipedia.org/wiki/Modelo-vista-controlador)
